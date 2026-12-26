@@ -8,8 +8,16 @@ export const PAGES = [
     url: '/open-source/',
   },
   {
-    aliases: ['websites', 'sites'],
-    url: '/websites/',
+    aliases: [
+      'contraptions',
+      'projects',
+      'side quests',
+      'shenanigans',
+      'experiments',
+      'websites',
+      'sites',
+    ],
+    url: '/contraptions/',
   },
   {
     aliases: ['playlists', 'music'],

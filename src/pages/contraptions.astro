@@ -1,0 +1,15 @@
+---
+import TVLayout from '../layouts/TVLayout.astro'
+import { projects } from '../modules/projects'
+import ProjectList from '../components/ProjectList.astro'
+---
+
+<TVLayout
+  title="contraptions"
+  description="Side quests and other shenanigans by Christian Kaisermann."
+>
+  <article>
+    <p class="big-text spacer-b">side quests and other shenanigans</p>
+    <ProjectList items={projects.contraptions} />
+  </article>
+</TVLayout>

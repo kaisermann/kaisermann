@@ -98,16 +98,16 @@ export const projects: Record<string, Project[]> = {
       description: 'static website workflow forked from Crius',
     },
   ],
-  sites: [
+  contraptions: [
     {
-      url: 'https://github.com/kaisermann/kaisermann',
-      name: 'kaisermann.me v2',
-      description: 'this website',
+      url: '/babylon-berlin-intro/',
+      name: 'babylon berlin intros',
+      description: 'the title sequences of all five seasons, side by side',
     },
     {
-      url: 'http://v1.kaisermann.me',
-      name: 'kaisermann.me v1',
-      description: 'first version of my personal website',
+      url: 'https://solardancer.kaisermann.me',
+      name: 'solar.dance',
+      description: "just two lil' CSS guys dancing",
     },
     {
       url: 'https://copymoji.kaisermann.me',
@@ -120,14 +120,14 @@ export const projects: Record<string, Project[]> = {
       description: 'lookup the musical genres of an artist',
     },
     {
-      url: 'https://solardancer.kaisermann.me',
-      name: 'solar.dance',
-      description: "just two lil' CSS guys dancing",
+      url: 'https://github.com/kaisermann/kaisermann',
+      name: 'kaisermann.me v2',
+      description: 'this website',
     },
     {
-      url: '/babylon-berlin-intro/',
-      name: 'babylon berlin intros',
-      description: 'the title sequences of all five seasons, side by side',
+      url: 'http://v1.kaisermann.me',
+      name: 'kaisermann.me v1',
+      description: 'first version of my personal website',
     },
   ],
 } as const
