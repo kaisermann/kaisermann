@@ -102,7 +102,7 @@ export const projects: Record<string, Project[]> = {
     {
       url: '/babylon-berlin-intro/',
       name: 'babylon berlin intros',
-      description: 'the title sequences of all five seasons, side by side',
+      description: "a homage to the show's beautiful intro",
     },
     {
       url: 'https://solardancer.kaisermann.me',
