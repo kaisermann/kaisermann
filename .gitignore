@@ -23,3 +23,8 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# Impeccable design notes, kept local
+DESIGN.md
+PRODUCT.md
+.impeccable/
