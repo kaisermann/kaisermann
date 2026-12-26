@@ -16,8 +16,6 @@ dependencies:
   - nodejs
   - pnpm_10
   - wrangler
-  - curl
-  - jq
 
 environment:
   # Use the pnpm from Nix. The copy pnpm downloads to match "packageManager"
@@ -29,19 +27,7 @@ steps:
     command: pnpm install --frozen-lockfile
   - name: Build
     command: pnpm run build
-  - name: Set production branch (one time)
-    command: |
-      curl -sS --fail-with-body -X PATCH \
-        -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json" \
-        --data '{"production_branch":"main"}' \
-        "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/kaisermann" \
-        | jq -c '{success, errors, production_branch: .result.production_branch}'
   - name: Deploy to Cloudflare Pages
     # "main" must match the Pages project's production branch.
     # Any other name creates a preview instead of updating the live site.
     command: wrangler pages deploy dist --project-name=kaisermann --branch=main
-  - name: Check production deployment (one time)
-    command: |
-      curl -sS --fail-with-body -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
-        "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/kaisermann" \
-        | jq -c '.result | {production_branch, live: (.canonical_deployment | {url, environment, commit: .deployment_trigger.metadata.commit_hash})}'
