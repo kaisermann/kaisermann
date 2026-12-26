@@ -124,5 +124,10 @@ export const projects: Record<string, Project[]> = {
       name: 'solar.dance',
       description: "just two lil' CSS guys dancing",
     },
+    {
+      url: '/babylon-berlin-intro/',
+      name: 'babylon berlin intros',
+      description: 'the title sequences of all five seasons, side by side',
+    },
   ],
 } as const
