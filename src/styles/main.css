@@ -113,7 +113,8 @@ body,
   }
 }
 
-body {
+/* On html, not body: while pages change, the browser's animation covers the body. */
+html {
   cursor: var(--cursor-default);
 }
 
