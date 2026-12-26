@@ -96,6 +96,10 @@ if (!playlists.length) {
 
 <TVLayout title="playlists">
   <article>
+    <p class="intro">
+      These playlists help me go through my day-to-day life and to focus on
+      literally anything. They are constant work-in-progress.
+    </p>
     <ul class="playlist-list">
       {
         playlists.map((playlist) => (
@@ -119,21 +123,12 @@ if (!playlists.length) {
         ))
       }
     </ul>
-
-    <p class="big-text">
-      These playlists help me go through my day-to-day life and to focus on
-      literally anything. They are constant work-in-progress.
-    </p>
   </article>
 </TVLayout>
 
 <style>
-  .playlist-list {
-    margin-bottom: 2rem;
-
-    & li {
-      margin-bottom: 1.4rem;
-    }
+  .playlist-list li {
+    margin-bottom: 1.4rem;
   }
 
   .playlist-img {

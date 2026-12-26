@@ -3,6 +3,24 @@
   text-transform: uppercase;
 }
 
+.page-content {
+  position: relative;
+}
+
+/*
+ * A page's introduction. Small, so the names in the list below it lead. It
+ * hangs in the empty space above the list, which therefore starts at the same
+ * height on every page.
+ */
+.intro {
+  position: absolute;
+  bottom: 100%;
+  max-width: 60ch;
+  text-wrap: balance;
+  margin-bottom: 1.4rem;
+  text-transform: uppercase;
+}
+
 .button-text {
   /** for backwards compatibility */
   font-family: inherit;
