@@ -93,7 +93,7 @@ export const projects: Record<string, Project[]> = {
       description: 'static website workflow forked from Crius',
     },
   ],
-  contraptions: [
+  'side-projects': [
     {
       url: '/babylon-berlin-intro/',
       name: 'babylon berlin intros',

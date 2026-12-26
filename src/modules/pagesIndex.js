@@ -9,7 +9,7 @@ export const PAGES = [
   },
   {
     aliases: [
-      'contraptions',
+      'side-projects',
       'projects',
       'side quests',
       'shenanigans',
@@ -17,7 +17,7 @@ export const PAGES = [
       'websites',
       'sites',
     ],
-    url: '/contraptions/',
+    url: '/side-projects/',
   },
   {
     aliases: ['playlists', 'music'],
