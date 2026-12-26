@@ -1,0 +1,33 @@
+# Builds the site and uploads it to the Cloudflare Pages project "kaisermann",
+# which serves https://kaisermann.me. Runs on every push to main, or manually.
+#
+# Needs two secrets in the Tangled repo (Settings > Pipelines > Secrets):
+#   CLOUDFLARE_API_TOKEN   custom token with only "Account > Cloudflare Pages > Edit"
+#   CLOUDFLARE_ACCOUNT_ID
+when:
+  - event: push
+    branch: main
+  - event: manual
+
+engine: microvm
+image: nixos
+
+dependencies:
+  - nodejs
+  - pnpm_10
+  - wrangler
+
+environment:
+  # Use the pnpm from Nix. The copy pnpm downloads to match "packageManager"
+  # may be a prebuilt binary that cannot start on NixOS.
+  npm_config_manage_package_manager_versions: "false"
+
+steps:
+  - name: Install dependencies
+    command: pnpm install --frozen-lockfile
+  - name: Build
+    command: pnpm run build
+  - name: Deploy to Cloudflare Pages
+    # "master" is the Pages project's production branch, not the Git branch.
+    # Any other name creates a preview instead of updating the live site.
+    command: wrangler pages deploy dist --project-name=kaisermann --branch=master
