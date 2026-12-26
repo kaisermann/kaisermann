@@ -43,11 +43,6 @@ export const projects: Record<string, Project[]> = {
       description: 'SDK for developing apps for the Mamba POS system',
     },
     {
-      url: 'https://github.com/stone-payments/pos-mamba-app-template',
-      name: 'pos-mamba-app-template',
-      description: 'template for creating apps for the Mamba POS system',
-    },
-    {
       url: 'https://github.com/kaisermann/photoswippy',
       name: 'photoswippy',
       description: 'a PhotoSwipe friendly wrapper',
@@ -70,7 +65,7 @@ export const projects: Record<string, Project[]> = {
     {
       url: 'https://github.com/kaisermann/post-links',
       name: 'post-links',
-      description: 'open <a> links using POST instead of GET',
+      description: 'open &lt;a&gt; links using POST instead of GET',
     },
     {
       url: 'https://github.com/kaisermann/aph',
